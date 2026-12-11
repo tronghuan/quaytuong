@@ -22,7 +22,7 @@
   },
   "popups": [
    {
-    "id": "welcome-2026-12",
+    "id": "welcome-2026-12-tg",
     "show": "once",
     "start": "2026-12-01",
     "end": "2027-01-31",
@@ -31,10 +31,17 @@
      "en": "Welcome!"
     },
     "text": {
-     "vi": "Cảm ơn bạn đã dùng Quay Tướng! Khi có bản mới, app sẽ tự báo và cập nhật giúp bạn.",
-     "en": "Thanks for using the General Spinner! The app will tell you about new versions and update itself."
+     "vi": "Cảm ơn bạn đã dùng Quay Tướng! Tham gia nhóm Telegram để hỏi đáp, góp ý và nhận tin bản mới.",
+     "en": "Thanks for using the General Spinner! Join the Telegram group for help, feedback and release news."
     },
-    "image": ""
+    "image": "",
+    "button": {
+     "text": {
+      "vi": "Vào nhóm Telegram",
+      "en": "Join Telegram group"
+     },
+     "url": "https://t.me/+xj6fdvHMXrUwYzQ1"
+    }
    }
   ],
   "donate": {
@@ -58,5 +65,5 @@
    "burst": 10
   }
  },
- "sig": "Ogu10OIO5ELXPnutb2mmqL6q1OhhOPKw1/BD7btZG1J8E7+ZuoW+eJTBv4mPQDlgpH7MFZHYzyjPhnIOOvc/Aw=="
+ "sig": "971l5aXAypAlfTGMMtGKwC45wdOKs9KJwByPACeTEIZIXWvGRNkneNEsg0JH7qnz1oYudCIZodDOQsQ6PDUwCg=="
 }

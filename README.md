@@ -2,6 +2,8 @@
 
 Tool tự động **làm mới quán rượu (Tuyển mộ Tướng)** trong Evony cho tới khi tuyển được những tướng bạn chọn. Miễn phí.
 
+💬 **Nhóm Telegram** (hỏi đáp, góp ý, tin bản mới): https://t.me/+xj6fdvHMXrUwYzQ1
+
 ## Tải về
 
 Vào mục **[Releases](https://github.com/tronghuan/quaytuong/releases/latest)** và tải file `QuayTuong-x.y.z.zip`. Giải nén ra một thư mục, ví dụ `D:\QuayTuong`, rồi chạy `QuayTuong.exe`.
