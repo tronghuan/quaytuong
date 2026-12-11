@@ -1,0 +1,62 @@
+{
+ "payload": {
+  "update": {
+   "latest_version": "1.0.0",
+   "min_version": "",
+   "download_url": "https://github.com/tronghuan/quaytuong/releases/latest",
+   "guide_url": "https://github.com/tronghuan/quaytuong/blob/main/huong_dan_cap_nhat.md",
+   "package_url": "https://github.com/tronghuan/quaytuong/releases/download/v1.0.0/QuayTuong-1.0.0.zip",
+   "package_sha256": "5c5dc7d23ed87c79683d11f651433628e6e740a0d1fc0bd06ef8f340f7acb5c5",
+   "package_size": 113283080,
+   "notes": {
+    "vi": "Bản phát hành đầu tiên.",
+    "en": "First release."
+   }
+  },
+  "kill_switch": {
+   "enabled": false,
+   "message": {
+    "vi": "Game vừa cập nhật, tool tạm khoá để tránh mất gem. Vui lòng chờ bản mới.",
+    "en": "The game just updated; the tool is paused to avoid wasting gems. Please wait for a new version."
+   }
+  },
+  "popups": [
+   {
+    "id": "welcome-2026-12",
+    "show": "once",
+    "start": "2026-12-01",
+    "end": "2027-01-31",
+    "title": {
+     "vi": "Chào mừng!",
+     "en": "Welcome!"
+    },
+    "text": {
+     "vi": "Cảm ơn bạn đã dùng Quay Tướng! Khi có bản mới, app sẽ tự báo và cập nhật giúp bạn.",
+     "en": "Thanks for using the General Spinner! The app will tell you about new versions and update itself."
+    },
+    "image": ""
+   }
+  ],
+  "donate": {
+   "message": {
+    "vi": "Tool miễn phí. Nếu thấy hữu ích, mời mình ly cà phê nhé ☕",
+    "en": "This tool is free. If it helps, buy me a coffee ☕"
+   },
+   "bank": {
+    "bank_name": "Techcombank",
+    "account_number": "5566778805",
+    "account_name": "DAO TRONG HUAN",
+    "note": {
+     "vi": "Ung ho Quay Tuong",
+     "en": "Quay Tuong donation"
+    },
+    "qr_image": "https://raw.githubusercontent.com/tronghuan/quaytuong/main/qr_bank.png"
+   }
+  },
+  "config_defaults": {
+   "click_gap": 0.5,
+   "burst": 10
+  }
+ },
+ "sig": "Ogu10OIO5ELXPnutb2mmqL6q1OhhOPKw1/BD7btZG1J8E7+ZuoW+eJTBv4mPQDlgpH7MFZHYzyjPhnIOOvc/Aw=="
+}
